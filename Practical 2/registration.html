@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration | Campus Desk</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <aside class="side"><div class="logo">campus<span>desk</span></div><p class="overline">STUDENT SERVICES / FORM 02</p><h1>Your next chapter starts here.</h1><p class="side-text">A simple registration experience designed for students, with every detail in one place.</p><div class="side-bottom">ACADEMIC INTAKE · 2026</div></aside>
+    <section class="content">
+      <header><span>NEW STUDENT</span><span class="step">STEP 01 / 01</span></header>
+      <h2>Registration form</h2><p class="muted">Enter your details below to create a sample student record.</p>
+      <form id="registrationForm">
+        <div class="field"><label for="name">Full name</label><input id="name" type="text" placeholder="e.g. Prince Mishra" required></div>
+        <div class="two"><div class="field"><label for="email">Email address</label><input id="email" type="email" placeholder="you@example.com" required></div><div class="field"><label for="phone">Phone number</label><input id="phone" type="tel" placeholder="10-digit number" pattern="[0-9]{10}" required></div></div>
+        <div class="two"><div class="field"><label for="dob">Date of birth</label><input id="dob" type="date" required></div><div class="field"><label for="course">Choose course</label><select id="course" required><option value="">Select a course</option><option>B.Tech CSE</option><option>BCA</option><option>BBA</option><option>Diploma in Computer Science</option></select></div></div>
+        <fieldset><legend>Gender</legend><label class="radio"><input type="radio" name="gender" value="Male" required> Male</label><label class="radio"><input type="radio" name="gender" value="Female"> Female</label><label class="radio"><input type="radio" name="gender" value="Other"> Other</label></fieldset>
+        <button type="submit">Add student record ↗</button><p id="message" aria-live="polite"></p>
+      </form>
+      <section class="table-section"><div class="table-head"><h3>Sample student directory</h3><span>03 RECORDS</span></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Roll no.</th><th>Course</th></tr></thead><tbody><tr><td>Aarav Sharma</td><td>RISU001</td><td>B.Tech CSE</td></tr><tr><td>Meera Patel</td><td>RISU002</td><td>BCA</td></tr><tr><td>Kabir Verma</td><td>RISU003</td><td>BBA</td></tr></tbody></table></div></section>
+    </section>
+  </main><script src="script.js"></script>
+</body></html>

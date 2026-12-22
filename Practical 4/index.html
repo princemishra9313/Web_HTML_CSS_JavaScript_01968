@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Orbit Calculator</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <main class="shell">
+    <header><div class="brand"><span class="orb">✳</span> ORBIT<span class="thin"> / CALCULATOR</span></div><span class="version">BASIC TOOL · 04</span></header>
+    <section class="intro"><p>SMALL TOOL, BIG THINKING.</p><h1>Make numbers<br><em>make sense.</em></h1></section>
+    <section class="calculator">
+      <div class="display-label">YOUR RESULT</div><div id="result" class="result" aria-live="polite">0</div>
+      <div class="inputs"><label>FIRST NUMBER<input type="number" id="num1" placeholder="Enter a number"></label><label>SECOND NUMBER<input type="number" id="num2" placeholder="Enter a number"></label></div>
+      <div class="actions"><button data-op="add">＋ <span>ADD</span></button><button data-op="subtract">− <span>SUBTRACT</span></button><button data-op="multiply">× <span>MULTIPLY</span></button><button data-op="divide">÷ <span>DIVIDE</span></button></div>
+      <p id="message">Choose an operation to calculate.</p>
+      <button class="reset" id="reset">Reset values ↺</button>
+    </section>
+    <footer><span>BUILT WITH HTML · CSS · JAVASCRIPT</span><span>BY PRINCE MISHRA</span></footer>
+  </main><script src="script.js"></script>
+</body></html>
